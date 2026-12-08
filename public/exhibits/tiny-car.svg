@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img">
+  <title>Tiny Car</title>
+  <desc>A small red car with teal windows and round wheels.</desc>
+  <circle cx="128" cy="128" r="116" fill="#f4e7cf" stroke="#2a1512" stroke-width="10"/>
+  <g stroke="#2a1512" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M42 158c0-12 10-22 24-22h18l18-26c6-8 14-12 24-12h28c10 0 19 5 25 14l16 24h4c12 0 22 10 22 22v10H42z" fill="#7a241d"/>
+    <path d="M96 136h70l-14-20c-4-6-9-8-16-8h-24c-6 0-11 3-15 8z" fill="#2f6f6a"/>
+    <circle cx="84" cy="170" r="22" fill="#2a1512"/>
+    <circle cx="84" cy="170" r="9" fill="#d4a64a" stroke="none"/>
+    <circle cx="178" cy="170" r="22" fill="#2a1512"/>
+    <circle cx="178" cy="170" r="9" fill="#d4a64a" stroke="none"/>
+    <circle cx="210" cy="150" r="7" fill="#d4a64a" stroke="none"/>
+  </g>
+</svg>

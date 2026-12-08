@@ -1,0 +1,18 @@
+.mc-mention {
+  color: inherit;
+  font-weight: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  overflow-wrap: anywhere;
+}
+
+.mc-mention:hover {
+  text-decoration-thickness: 2px;
+}
+
+.mc-mention:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+  border-radius: 2px;
+}

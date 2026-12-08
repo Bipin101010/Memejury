@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img">
+  <title>Rubber Chicken</title>
+  <desc>A rubber chicken with an orange beak and a red comb.</desc>
+  <circle cx="128" cy="128" r="116" fill="#f4e7cf" stroke="#2a1512" stroke-width="10"/>
+  <g stroke="#2a1512" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M66 178c-8-18 0-36 16-42 6-18 22-30 40-30 4-16 18-28 36-28 22 0 38 16 38 34 0 14-8 26-20 32 14 6 22 20 22 34 0 18-16 30-36 30H94c-16 0-26-14-28-30z" fill="#d4a64a"/>
+    <path d="M196 114l30 10-30 12z" fill="#7a241d"/>
+    <circle cx="172" cy="96" r="6" fill="#2a1512" stroke="none"/>
+    <path d="M158 76c4-8 12-10 18-8M170 70c4-8 12-10 18-6" fill="none" stroke="#7a241d" stroke-width="6"/>
+    <path d="M100 158c18 14 40 12 54-2" fill="none" stroke="#2f6f6a" stroke-width="6"/>
+  </g>
+</svg>

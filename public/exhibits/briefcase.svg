@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img">
+  <title>Briefcase</title>
+  <desc>A brown leather briefcase with a brass clasp.</desc>
+  <circle cx="128" cy="128" r="116" fill="#f4e7cf" stroke="#2a1512" stroke-width="10"/>
+  <g stroke="#2a1512" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="54" y="92" width="148" height="92" rx="16" fill="#7a241d"/>
+    <path d="M102 92V78c0-11 9-20 20-20h12c11 0 20 9 20 20v14" fill="none"/>
+    <path d="M54 128h148" fill="none" stroke-width="6"/>
+    <rect x="116" y="116" width="24" height="24" rx="5" fill="#d4a64a"/>
+  </g>
+</svg>

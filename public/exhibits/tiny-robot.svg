@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img">
+  <title>Tiny Robot</title>
+  <desc>A boxy teal robot head with an antenna and bright eyes.</desc>
+  <circle cx="128" cy="128" r="116" fill="#f4e7cf" stroke="#2a1512" stroke-width="10"/>
+  <g stroke="#2a1512" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="128" y1="70" x2="128" y2="46"/>
+    <circle cx="128" cy="38" r="12" fill="#d4a64a"/>
+    <rect x="54" y="74" width="24" height="44" rx="8" fill="#7a241d"/>
+    <rect x="178" y="74" width="24" height="44" rx="8" fill="#7a241d"/>
+    <rect x="66" y="66" width="124" height="124" rx="24" fill="#2f6f6a"/>
+    <rect x="88" y="94" width="80" height="58" rx="14" fill="#f4e7cf"/>
+    <circle cx="110" cy="118" r="10" fill="#2a1512" stroke="none"/>
+    <circle cx="146" cy="118" r="10" fill="#2a1512" stroke="none"/>
+    <path d="M104 140h48" fill="none"/>
+  </g>
+</svg>

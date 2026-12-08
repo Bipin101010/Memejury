@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img">
+  <title>Dumpster Fire</title>
+  <desc>A teal dumpster with flames rising from the open lid.</desc>
+  <circle cx="128" cy="128" r="116" fill="#f4e7cf" stroke="#2a1512" stroke-width="10"/>
+  <g stroke="#2a1512" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M70 138h116l-12 76H82z" fill="#2f6f6a"/>
+    <path d="M128 120c-22-18-18-42 0-64 2 18 14 24 20 38 6-12 4-24 2-32 20 22 24 44 8 58-8 8-20 10-30 0z" fill="#7a241d"/>
+    <path d="M128 112c-10-10-8-22 0-34 2 10 8 14 10 22 3-6 2-12 1-16 10 12 12 24 4 30-4 4-10 4-15-2z" fill="#d4a64a" stroke="none"/>
+    <rect x="58" y="118" width="140" height="20" rx="5" fill="#d4a64a"/>
+    <rect x="110" y="108" width="36" height="12" rx="4" fill="#7a241d"/>
+    <circle cx="94" cy="214" r="8" fill="#2a1512"/>
+    <circle cx="162" cy="214" r="8" fill="#2a1512"/>
+  </g>
+</svg>

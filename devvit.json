@@ -1,0 +1,103 @@
+{
+  "$schema": "https://developers.reddit.com/schema/config-file.v1.json",
+  "name": "memejury",
+  "marketingAssets": {
+    "icon": "assets/icon.png"
+  },
+  "post": {
+    "dir": "dist/client",
+    "entrypoints": {
+      "default": {
+        "inline": true,
+        "entry": "splash.html"
+      },
+      "game": {
+        "entry": "game.html",
+        "height": "tall"
+      }
+    }
+  },
+  "server": {
+    "dir": "dist/server",
+    "entry": "index.cjs"
+  },
+  "permissions": {
+    "redis": true,
+    "media": true,
+    "realtime": true,
+    "reddit": {
+      "enable": true,
+      "asUser": [
+        "SUBMIT_COMMENT",
+        "SUBSCRIBE_TO_SUBREDDIT"
+      ]
+    }
+  },
+  "menu": {
+    "items": [
+      {
+        "label": "Post today's case now (demo post)",
+        "description": "Create today's public courtroom post and open its demo link",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/post-today"
+      },
+      {
+        "label": "Create fresh demo post",
+        "description": "Create a NEW public demo post with the current default entrypoint and open it to copy",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/create-demo-post"
+      },
+      {
+        "label": "Run court clock now",
+        "description": "Open the daily post, announce the jury, and compute verdicts",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/run-clock"
+      },
+      {
+        "label": "Review reported exhibits",
+        "description": "Review today's reported captions and remove one",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/review-reports"
+      },
+      {
+        "label": "Force yesterday's verdict",
+        "description": "Compute and announce yesterday's verdict now",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/force-verdict"
+      },
+      {
+        "label": "Today's funnel",
+        "description": "Show today's funnel event counts",
+        "location": "subreddit",
+        "forUserType": "moderator",
+        "endpoint": "/internal/menu/funnel"
+      }
+    ]
+  },
+  "forms": {
+    "modRemoveCaption": "/internal/form/mod-remove"
+  },
+  "triggers": {
+    "onAppInstall": "/internal/triggers/on-app-install"
+  },
+  "scheduler": {
+    "tasks": {
+      "court-clock": {
+        "endpoint": "/internal/scheduler/court-clock",
+        "cron": "*/2 * * * *"
+      }
+    }
+  },
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vite build"
+  },
+  "dev": {
+    "subreddit": "memecourt_hq_dev"
+  }
+}

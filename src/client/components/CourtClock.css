@@ -1,0 +1,553 @@
+.mc-clock {
+  --mc-clock-surface: var(--mc-paper, #f6ecd8);
+  --mc-clock-sheet-surface: var(--mc-paper-2, #efe0c4);
+  --mc-clock-ink: var(--mc-ink, #241711);
+  --mc-clock-muted: var(--mc-ink-faint, #7a6252);
+  --mc-clock-line: var(--mc-line, rgba(36, 23, 17, 0.16));
+  --mc-clock-accent: var(--mc-gold, #c08a2e);
+  --mc-clock-accent-soft: rgba(192, 138, 46, 0.16);
+  --mc-clock-accent-ink: #6f4e12;
+  --mc-clock-border: rgba(192, 138, 46, 0.42);
+  --mc-clock-brass: var(--mc-gold, #c08a2e);
+  --mc-clock-brass-bright: var(--mc-gold-bright, #e8b64c);
+  --mc-clock-brass-dim: var(--mc-gold-dim, #8a6520);
+  --mc-clock-tick-day: rgba(73, 45, 10, 0.64);
+  --mc-clock-tick-night: rgba(250, 234, 196, 0.74);
+  --mc-clock-star: #f4dfa4;
+  --mc-clock-hand-glow: rgba(232, 182, 76, 0.55);
+  --mc-clock-day-face: #f5e6bb;
+  --mc-clock-day-face-2: #dfbd7b;
+  --mc-clock-night-face: #12373d;
+  --mc-clock-night-face-2: #3b1c26;
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--mc-space-3, 0.75rem);
+  width: 100%;
+  min-width: 0;
+  padding: var(--mc-space-4, 1rem);
+  border: 1px solid var(--mc-clock-border);
+  border-radius: var(--mc-radius, 14px);
+  color: var(--mc-clock-ink);
+  background-color: var(--mc-clock-surface);
+  background-image:
+    radial-gradient(
+      ellipse 92% 68% at 50% -18%,
+      var(--mc-clock-accent-soft),
+      transparent 62%
+    ),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.07), transparent 46%);
+  box-shadow:
+    0 22px 44px -32px var(--mc-shadow, rgba(36, 23, 17, 0.28)),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  font-family: var(
+    --mc-font-body,
+    'Trebuchet MS',
+    'Segoe UI',
+    system-ui,
+    sans-serif
+  );
+  isolation: isolate;
+}
+
+.mc-clock--day {
+  --mc-clock-accent: var(--mc-gold, #c08a2e);
+  --mc-clock-accent-soft: rgba(192, 138, 46, 0.16);
+  --mc-clock-accent-ink: #6f4e12;
+  --mc-clock-border: rgba(192, 138, 46, 0.42);
+}
+
+.mc-clock--night {
+  --mc-clock-surface: #172629;
+  --mc-clock-sheet-surface: #203236;
+  --mc-clock-ink: #f3e6cc;
+  --mc-clock-muted: #b4cbc6;
+  --mc-clock-line: rgba(243, 230, 204, 0.18);
+  --mc-clock-accent: var(--mc-teal-light, #45b3a8);
+  --mc-clock-accent-soft: rgba(69, 179, 168, 0.14);
+  --mc-clock-accent-ink: #8fe6da;
+  --mc-clock-border: rgba(69, 179, 168, 0.38);
+
+  background-image:
+    radial-gradient(
+      ellipse 92% 68% at 50% -18%,
+      rgba(69, 179, 168, 0.17),
+      transparent 62%
+    ),
+    radial-gradient(
+      ellipse 80% 58% at 92% 104%,
+      rgba(127, 37, 48, 0.24),
+      transparent 68%
+    ),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.05), transparent 46%);
+}
+
+.mc-clock__main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    'dial info'
+    'readout readout';
+  align-items: start;
+  justify-items: center;
+  gap: var(--mc-space-3, 0.75rem);
+  min-width: 0;
+}
+
+.mc-clock__dial {
+  grid-area: dial;
+  width: min(100%, 286px);
+  aspect-ratio: 1;
+  justify-self: center;
+  color: var(--mc-clock-ink);
+}
+
+.mc-clock__face {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  filter: drop-shadow(0 12px 18px var(--mc-shadow, rgba(36, 23, 17, 0.28)));
+}
+
+.mc-clock__readout {
+  grid-area: readout;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--mc-space-1, 0.25rem);
+  width: 100%;
+  min-width: 0;
+  text-align: center;
+}
+
+.mc-clock__headline {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  min-width: 0;
+}
+
+.mc-clock__session {
+  margin: 0;
+  color: var(--mc-clock-ink);
+  font-family: var(
+    --mc-font-display,
+    Georgia,
+    'Times New Roman',
+    serif
+  );
+  font-size: 0.86rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+.mc-clock__phase {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  margin: 0;
+  padding: 0.16rem 0.6rem;
+  border: 1px solid var(--mc-clock-line);
+  border-radius: 999px;
+  color: var(--mc-clock-accent-ink);
+  background-color: var(--mc-clock-accent-soft);
+  font-size: 0.66rem;
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.mc-clock__label {
+  margin: 0.2rem 0 0;
+  color: var(--mc-clock-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+.mc-clock__countdown {
+  margin: 0;
+  color: var(--mc-clock-ink);
+  font-family: var(
+    --mc-font-mono,
+    ui-monospace,
+    'Cascadia Mono',
+    'Courier New',
+    monospace
+  );
+  font-size: clamp(1.9rem, 8.5vw, 2.6rem);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: 0.02em;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  text-wrap: nowrap;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.mc-clock__foot {
+  margin: 0;
+  color: var(--mc-clock-muted);
+  font-size: 0.7rem;
+  line-height: 1.4;
+  letter-spacing: 0.015em;
+  text-wrap: pretty;
+}
+
+.mc-clock__info {
+  grid-area: info;
+  display: inline-grid;
+  place-items: center;
+  justify-self: end;
+  align-self: start;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 1px solid var(--mc-clock-border);
+  border-radius: 50%;
+  color: var(--mc-clock-accent-ink);
+  background-color: transparent;
+  background-image: radial-gradient(
+    circle at 34% 26%,
+    rgba(255, 255, 255, 0.26),
+    transparent 56%
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.2),
+    0 2px 0 rgba(0, 0, 0, 0.08);
+  font-family: var(
+    --mc-font-display,
+    Georgia,
+    'Times New Roman',
+    serif
+  );
+  font-size: 1.02rem;
+  font-style: italic;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.mc-clock__info > span {
+  pointer-events: none;
+  transform: translateY(-0.03em);
+}
+
+.mc-clock__info:active {
+  transform: translateY(1px);
+}
+
+.mc-clock__info:focus-visible {
+  outline: 3px solid var(--mc-clock-accent);
+  outline-offset: 3px;
+}
+
+.mc-clock__sheet {
+  display: flex;
+  flex-direction: column;
+  gap: var(--mc-space-1, 0.25rem);
+  min-width: 0;
+  padding: var(--mc-space-3, 0.75rem);
+  border: 1px solid var(--mc-clock-line);
+  border-left: 3px solid var(--mc-clock-accent);
+  border-radius: calc(var(--mc-radius, 14px) - 6px);
+  color: var(--mc-clock-ink);
+  background-color: var(--mc-clock-sheet-surface);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.mc-clock__sheet[hidden] {
+  display: none;
+}
+
+.mc-clock__sheet-title {
+  margin: 0;
+  color: var(--mc-clock-accent-ink);
+  font-family: var(
+    --mc-font-display,
+    Georgia,
+    'Times New Roman',
+    serif
+  );
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.mc-clock__sheet-text {
+  margin: 0;
+  color: var(--mc-clock-ink);
+  font-size: 0.78rem;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+.mc-clock__sun-ray {
+  stroke: #b88126;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  opacity: 0.82;
+}
+
+.mc-clock__sun-disc {
+  filter: drop-shadow(0 0 4px rgba(232, 182, 76, 0.62));
+}
+
+.mc-clock__moon-disc {
+  filter: drop-shadow(0 0 4px rgba(255, 239, 190, 0.34));
+}
+
+.mc-clock__star {
+  fill: var(--mc-clock-star);
+  opacity: 0.82;
+}
+
+.mc-clock__tick {
+  stroke-width: 1.15;
+  stroke-linecap: round;
+}
+
+.mc-clock__tick--major {
+  stroke-width: 2.6;
+}
+
+.mc-clock__tick--day {
+  stroke: var(--mc-clock-tick-day);
+}
+
+.mc-clock__tick--night {
+  stroke: var(--mc-clock-tick-night);
+}
+
+.mc-clock__hour-label {
+  fill: var(--mc-clock-brass);
+  font-family: var(
+    --mc-font-mono,
+    ui-monospace,
+    'Cascadia Mono',
+    'Courier New',
+    monospace
+  );
+  font-size: 6.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  opacity: 0.9;
+}
+
+.mc-clock__vignette {
+  pointer-events: none;
+}
+
+.mc-clock__hand {
+  transform-box: view-box;
+  transform-origin: 120px 120px;
+  transition: transform 0.55s cubic-bezier(0.33, 1, 0.68, 1);
+}
+
+.mc-clock__hand-line {
+  stroke: var(--mc-clock-brass-bright);
+  stroke-width: 3.6;
+  stroke-linecap: round;
+  filter: drop-shadow(0 0 3px var(--mc-clock-hand-glow));
+}
+
+.mc-clock__hand-tip {
+  fill: var(--mc-clock-brass-bright);
+  filter: drop-shadow(0 0 3px var(--mc-clock-hand-glow));
+}
+
+.mc-clock__hand-counterweight {
+  stroke: var(--mc-clock-brass);
+  stroke-width: 5;
+  stroke-linecap: round;
+  opacity: 0.9;
+}
+
+.mc-clock__hand-weight {
+  fill: var(--mc-clock-brass-bright);
+}
+
+.mc-clock__hub {
+  stroke: var(--mc-clock-brass-dim);
+  stroke-width: 2;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.42));
+}
+
+.mc-clock__hub-ring {
+  fill: none;
+  stroke: var(--mc-clock-brass-bright);
+  stroke-width: 1;
+  opacity: 0.68;
+}
+
+.mc-clock__ring-inner {
+  fill: none;
+  stroke: rgba(0, 0, 0, 0.28);
+  stroke-width: 1;
+}
+
+.mc-clock--compact {
+  gap: var(--mc-space-2, 0.5rem);
+  padding: var(--mc-space-3, 0.75rem);
+}
+
+.mc-clock--compact .mc-clock__main {
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-areas: 'dial readout info';
+  align-items: center;
+  justify-items: start;
+  gap: var(--mc-space-3, 0.75rem);
+}
+
+.mc-clock--compact .mc-clock__dial {
+  width: clamp(84px, 26vw, 108px);
+  justify-self: start;
+}
+
+.mc-clock--compact .mc-clock__readout {
+  align-items: flex-start;
+  gap: 0.08rem;
+  text-align: left;
+}
+
+.mc-clock--compact .mc-clock__headline {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem;
+}
+
+.mc-clock--compact .mc-clock__session {
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+}
+
+.mc-clock--compact .mc-clock__phase {
+  padding: 0.12rem 0.45rem;
+  font-size: 0.58rem;
+  letter-spacing: 0.1em;
+}
+
+.mc-clock--compact .mc-clock__label {
+  margin-top: 0.1rem;
+  font-size: 0.64rem;
+  letter-spacing: 0.1em;
+}
+
+.mc-clock--compact .mc-clock__countdown {
+  font-size: clamp(1.15rem, 5.2vw, 1.55rem);
+}
+
+.mc-clock--compact .mc-clock__foot {
+  font-size: 0.62rem;
+}
+
+.mc-clock--compact .mc-clock__info {
+  justify-self: end;
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  min-height: 40px;
+}
+
+.mc-clock--compact .mc-clock__sheet {
+  padding: var(--mc-space-2, 0.5rem) var(--mc-space-3, 0.75rem);
+}
+
+@media (hover: hover) {
+  .mc-clock__info:hover {
+    border-color: var(--mc-clock-accent);
+    background-color: var(--mc-clock-accent-soft);
+  }
+}
+
+@media (max-width: 640px) {
+  .mc-clock {
+    padding: var(--mc-space-3, 0.75rem);
+  }
+
+  .mc-clock:not(.mc-clock--compact) .mc-clock__dial {
+    width: min(100%, 232px);
+  }
+
+  .mc-clock:not(.mc-clock--compact) .mc-clock__countdown {
+    font-size: clamp(1.7rem, 10vw, 2.25rem);
+  }
+
+  .mc-clock--compact .mc-clock__main {
+    gap: var(--mc-space-2, 0.5rem);
+  }
+
+  .mc-clock--compact .mc-clock__dial {
+    width: clamp(78px, 24vw, 94px);
+  }
+
+  .mc-clock--compact .mc-clock__countdown {
+    font-size: clamp(1.1rem, 5.6vw, 1.45rem);
+  }
+}
+
+@media (max-width: 420px) {
+  .mc-clock {
+    gap: var(--mc-space-2, 0.5rem);
+    padding: var(--mc-space-2, 0.5rem) var(--mc-space-3, 0.75rem)
+      var(--mc-space-3, 0.75rem);
+  }
+
+  .mc-clock:not(.mc-clock--compact) .mc-clock__dial {
+    width: min(100%, 196px);
+  }
+
+  .mc-clock:not(.mc-clock--compact) .mc-clock__session {
+    font-size: 0.76rem;
+  }
+
+  .mc-clock:not(.mc-clock--compact) .mc-clock__countdown {
+    font-size: clamp(1.55rem, 10.5vw, 2rem);
+  }
+
+  .mc-clock:not(.mc-clock--compact) .mc-clock__foot {
+    font-size: 0.66rem;
+  }
+
+  .mc-clock--compact .mc-clock__main {
+    grid-template-columns: 72px minmax(0, 1fr) auto;
+    gap: var(--mc-space-2, 0.5rem);
+  }
+
+  .mc-clock--compact .mc-clock__dial {
+    width: 72px;
+  }
+
+  .mc-clock--compact .mc-clock__countdown {
+    font-size: 1.05rem;
+  }
+
+  .mc-clock--compact .mc-clock__foot {
+    font-size: 0.58rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mc-clock__hand {
+    transition: none;
+  }
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img">
+  <title>Trophy</title>
+  <desc>A brass trophy cup with handles and a dark base.</desc>
+  <circle cx="128" cy="128" r="116" fill="#f4e7cf" stroke="#2a1512" stroke-width="10"/>
+  <g stroke="#2a1512" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M76 62h104v40c0 30-22 56-52 56S76 132 76 102V62z" fill="#d4a64a"/>
+    <path d="M76 78H56c-12 0-20 10-20 22s8 22 20 22h14" fill="none"/>
+    <path d="M180 78h20c12 0 20 10 20 22s-8 22-20 22h-14" fill="none"/>
+    <path d="M118 158h20v28h-20z" fill="#7a241d"/>
+    <rect x="88" y="184" width="80" height="20" rx="6" fill="#7a241d"/>
+    <path d="M110 96l8 14 16 2-12 12 3 16-15-8-15 8 3-16-12-12 16-2z" fill="#f4e7cf" stroke="none"/>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img">
+  <title>Pizza Slice</title>
+  <desc>A triangular pizza slice with a crust and pepperoni.</desc>
+  <circle cx="128" cy="128" r="116" fill="#f4e7cf" stroke="#2a1512" stroke-width="10"/>
+  <g stroke="#2a1512" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M58 84c46-24 94-24 140 0l-62 132c-4 9-12 9-16 0z" fill="#d4a64a"/>
+    <path d="M58 84c46-24 94-24 140 0l-8 20c-40-18-84-18-124 0z" fill="#7a241d"/>
+    <circle cx="108" cy="128" r="12" fill="#7a241d" stroke="none"/>
+    <circle cx="150" cy="116" r="10" fill="#7a241d" stroke="none"/>
+    <circle cx="132" cy="164" r="11" fill="#7a241d" stroke="none"/>
+    <circle cx="120" cy="196" r="7" fill="#7a241d" stroke="none"/>
+  </g>
+</svg>

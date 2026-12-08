@@ -1,0 +1,247 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#33202f"/>
+      <stop offset="0.55" stop-color="#221525"/>
+      <stop offset="1" stop-color="#120c16"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6a4028"/>
+      <stop offset="0.14" stop-color="#4a2a1c"/>
+      <stop offset="1" stop-color="#2a1712"/>
+    </linearGradient>
+    <radialGradient id="lampGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd15c" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#ffd15c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moonGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c9d8ff" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#c9d8ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topScrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#08060a" stop-opacity="0.84"/>
+      <stop offset="0.62" stop-color="#08060a" stop-opacity="0.44"/>
+      <stop offset="1" stop-color="#08060a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="botScrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#08060a" stop-opacity="0"/>
+      <stop offset="0.34" stop-color="#08060a" stop-opacity="0.52"/>
+      <stop offset="1" stop-color="#08060a" stop-opacity="0.88"/>
+    </linearGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.46" r="0.72">
+      <stop offset="0.52" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.64"/>
+    </radialGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.6" fill="#ffffff" opacity="0.05"/>
+    </pattern>
+    <filter id="textShadow"><feDropShadow dx="0" dy="8" stdDeviation="3" flood-color="#000" flood-opacity="0.72"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.84" numOctaves="2" seed="23" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <filter id="blurSoft"><feGaussianBlur stdDeviation="16"/></filter>
+    <style>
+      .mt{font-family:Impact,'Arial Black',sans-serif;font-weight:900;fill:#ffffff;stroke:#0a0706;stroke-width:12;paint-order:stroke fill;stroke-linejoin:round;text-anchor:middle;letter-spacing:1.5px;filter:url(#textShadow)}
+      .lab{font-family:'Arial Black',Arial,sans-serif;font-weight:900;fill:#fff8ea}
+      .hand{font-family:'Segoe Print','Comic Sans MS',cursive;font-weight:700}
+      .mono{font-family:Consolas,'Courier New',monospace;font-weight:700}
+    </style>
+  </defs>
+
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" fill="url(#dots)"/>
+  <path d="M0 700H1200M0 300H1200" stroke="#40283e" stroke-width="3" opacity="0.45"/>
+
+  <g>
+    <rect x="54" y="214" width="276" height="348" rx="12" fill="#0c1730" stroke="#d8c3a3" stroke-width="9"/>
+    <circle cx="153" cy="294" r="44" fill="url(#moonGlow)"/>
+    <circle cx="153" cy="294" r="32" fill="#f6e7c9"/>
+    <circle cx="143" cy="284" r="7" fill="#d8cfb8" opacity="0.8"/>
+    <circle cx="162" cy="306" r="5" fill="#d8cfb8" opacity="0.7"/>
+    <g fill="#f6e7c9" opacity="0.72">
+      <circle cx="252" cy="254" r="3"/><circle cx="222" cy="334" r="2.2"/><circle cx="96" cy="360" r="2.4"/><circle cx="270" cy="390" r="2"/><circle cx="110" cy="250" r="2"/>
+    </g>
+    <path d="M192 214v348M54 384h276" stroke="#d8c3a3" stroke-width="7"/>
+    <path d="M44 562h296" stroke="#d8c3a3" stroke-width="10"/>
+    <path d="M34 214c18 22 22 54 20 96s-4 86 8 128l-28 10c-12-52-8-108-6-152 0-36-2-64-14-82z" fill="#5a1a16" stroke="#0a0706" stroke-width="6"/>
+    <path d="M350 214c-18 22-22 54-20 96s4 86-8 128l28 10c12-52 8-108 6-152 0-36 2-64 14-82z" fill="#5a1a16" stroke="#0a0706" stroke-width="6"/>
+  </g>
+
+  <g transform="rotate(-2 160 670)">
+    <rect x="62" y="590" width="196" height="166" rx="4" fill="#f3e4c4" stroke="#160f0d" stroke-width="6"/>
+    <text x="160" y="621" text-anchor="middle" class="lab" font-size="20" fill="#7a281f">STUDY PLAN</text>
+    <g class="hand" font-size="18" fill="#3a2018">
+      <text x="78" y="650">MON</text><text x="78" y="678">TUE</text><text x="78" y="706">WED</text><text x="78" y="734">EXAM</text>
+    </g>
+    <g class="hand" font-size="17" fill="#7a281f">
+      <text x="176" y="650">later</text><text x="176" y="678">later</text><text x="176" y="706">later</text><text x="176" y="734">help</text>
+    </g>
+    <path d="M166 640l26 6M166 668l26 6M166 696l26 6" stroke="#c0392b" stroke-width="3" opacity="0.8"/>
+  </g>
+
+  <g>
+    <circle cx="1000" cy="366" r="86" fill="url(#lampGlow)" opacity="0.55"/>
+    <g fill="#f6e7c9" stroke="#0a0706" stroke-width="6">
+      <path d="M920 366c-24-18-34-4-30 18 4 22 22 30 34 22z"/>
+      <path d="M1080 366c24-18 34-4 30 18-4 22-22 30-34 22z"/>
+    </g>
+    <circle cx="1000" cy="366" r="66" fill="#f6e7c9" stroke="#0a0706" stroke-width="8"/>
+    <circle cx="1000" cy="366" r="58" fill="none" stroke="#c8a870" stroke-width="3"/>
+    <g stroke="#3a2018" stroke-width="5" stroke-linecap="round">
+      <path d="M1000 366L1034 366"/>
+      <path d="M1000 366L1000 318"/>
+      <path d="M1000 366L1042 342" stroke="#c0392b" stroke-width="3"/>
+    </g>
+    <circle cx="1000" cy="366" r="7" fill="#3a2018"/>
+    <g fill="#3a2018">
+      <circle cx="1000" cy="312" r="4"/><circle cx="1000" cy="420" r="4"/><circle cx="946" cy="366" r="4"/><circle cx="1054" cy="366" r="4"/>
+    </g>
+    <g fill="none" stroke="#f6e7c9" stroke-width="4" stroke-linecap="round" opacity="0.4">
+      <path d="M916 320c-16 14-20 32-14 48"/>
+      <path d="M906 334c-10 12-12 24-8 36"/>
+    </g>
+    <text x="1000" y="462" text-anchor="middle" class="hand" font-size="19" fill="#f6e7c9" opacity="0.8">time flies</text>
+  </g>
+
+  <path d="M960 650 L1090 650 L1058 596 L988 596 Z" fill="#e3ad4d" stroke="#0a0706" stroke-width="7"/>
+  <path d="M1024 650v190" stroke="#0a0706" stroke-width="12"/>
+  <path d="M1024 650v190" stroke="#b07a27" stroke-width="5"/>
+  <ellipse cx="1024" cy="844" rx="56" ry="14" fill="#2a1712" stroke="#0a0706" stroke-width="6"/>
+  <ellipse cx="1000" cy="872" rx="140" ry="66" fill="url(#lampGlow)"/>
+
+  <rect x="0" y="840" width="1200" height="360" fill="url(#wood)"/>
+  <path d="M0 840h1200" stroke="#9a6640" stroke-width="5"/>
+  <path d="M0 866h1200" stroke="#1e100c" stroke-width="4" opacity="0.6"/>
+
+  <g>
+    <path d="M258 850 C248 906 254 964 276 1004 L696 1004 C708 948 704 884 674 836 C646 800 606 788 558 788 C480 788 288 806 258 850 Z" fill="#3f4a63" stroke="#0a0706" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M300 870c-10 40-8 90 4 122M650 866c14 38 14 92 2 124" fill="none" stroke="#6d7c9a" stroke-width="5" opacity="0.55"/>
+    <path d="M636 858 C690 884 714 946 708 1024 L664 1030 C672 968 656 916 618 890 Z" fill="#3f4a63" stroke="#0a0706" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M686 1034c16 2 30 6 34 18 4 12-12 20-30 16-16-4-24-14-20-24 2-6 8-10 16-10z" fill="#c98f68" stroke="#0a0706" stroke-width="6"/>
+    <path d="M590 790v54" stroke="#2a1712" stroke-width="6" opacity="0.5"/>
+
+    <path d="M472 764 C458 704 486 650 532 656 C546 616 596 614 618 650 C654 628 690 654 684 696 C704 716 696 750 680 766 C674 720 658 696 628 690 C612 670 582 668 562 686 C534 678 508 696 500 732 C496 748 486 758 472 764 Z" fill="#2a1a16" stroke="#0a0706" stroke-width="7" stroke-linejoin="round"/>
+    <circle cx="560" cy="764" r="88" fill="#c98f68" stroke="#0a0706" stroke-width="8"/>
+    <path d="M470 764c-20-2-30 12-26 30 4 16 20 20 34 10M642 764c20-2 30 12 26 30-4 16-20 20-34 10" fill="#c98f68" stroke="#0a0706" stroke-width="7"/>
+    <ellipse cx="608" cy="806" rx="52" ry="34" fill="#c98f68" stroke="#0a0706" stroke-width="7"/>
+    <path d="M520 752c10-10 30-12 42-4" fill="none" stroke="#5a3524" stroke-width="6" stroke-linecap="round"/>
+    <path d="M570 758c8 8 24 8 32 0" fill="none" stroke="#3a2018" stroke-width="6" stroke-linecap="round"/>
+    <path d="M524 792c10 6 22 4 28-4" fill="none" stroke="#a86a48" stroke-width="4" stroke-linecap="round"/>
+    <path d="M592 790c10 4 22 10 26 18" fill="none" stroke="#a86a48" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="606" cy="818" rx="14" ry="9" fill="#5a1a16" stroke="#0a0706" stroke-width="4"/>
+
+    <g transform="translate(514 700) rotate(-6)">
+      <circle cx="0" cy="0" r="26" fill="none" stroke="#0a0706" stroke-width="5"/>
+      <circle cx="48" cy="0" r="26" fill="none" stroke="#0a0706" stroke-width="5"/>
+      <path d="M26 0h22" stroke="#0a0706" stroke-width="5"/>
+    </g>
+    <path d="M470 730c-14 10-20 26-18 44M640 720c18 8 26 24 26 44" fill="none" stroke="#5a3528" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+  </g>
+
+  <g>
+    <path d="M300 850 Q470 826 600 862 L600 1028 Q470 998 300 1022 Z" fill="#f6e7c9" stroke="#0a0706" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M600 862 Q730 826 960 850 L960 1022 Q730 998 600 1028 Z" fill="#fff8ea" stroke="#0a0706" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M600 862v166" stroke="#b08a5a" stroke-width="4" opacity="0.6"/>
+    <g stroke="#b8a894" stroke-width="4" opacity="0.75" stroke-linecap="round">
+      <path d="M330 876h214M330 900h190M330 924h210M330 948h170M330 972h198"/>
+      <path d="M626 886h286M626 910h250M626 934h280M626 958h226"/>
+    </g>
+    <g fill="#ffe57a" opacity="0.65">
+      <rect x="334" y="890" width="188" height="14" rx="3"/>
+      <rect x="628" y="924" width="272" height="16" rx="3"/>
+      <rect x="628" y="950" width="188" height="14" rx="3"/>
+    </g>
+    <g transform="rotate(6 800 930)">
+      <rect x="738" y="878" width="150" height="112" fill="#ffb3a7" stroke="#0a0706" stroke-width="5"/>
+      <text x="813" y="908" text-anchor="middle" class="lab" font-size="20" fill="#7a281f">EXAM</text>
+      <text x="813" y="942" text-anchor="middle" class="lab" font-size="32" fill="#7a281f">09:00</text>
+      <text x="813" y="972" text-anchor="middle" class="hand" font-size="20" fill="#3a2018">3 hrs…</text>
+    </g>
+    <path d="M710 1020l58-8" stroke="#2c7d74" stroke-width="16" stroke-linecap="round"/>
+    <path d="M714 1024l60-8" stroke="#174b46" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(790 794)">
+    <circle cx="-58" cy="-34" r="17" fill="#c0392b" stroke="#0a0706" stroke-width="5"/>
+    <circle cx="58" cy="-34" r="17" fill="#c0392b" stroke="#0a0706" stroke-width="5"/>
+    <path d="M-58 -46v-14M58 -46v-14" stroke="#0a0706" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="52" fill="#c0392b" stroke="#0a0706" stroke-width="8"/>
+    <circle cx="0" cy="0" r="41" fill="#f6e7c9" stroke="#0a0706" stroke-width="4"/>
+    <g stroke="#3a2018" stroke-width="5" stroke-linecap="round">
+      <path d="M0 0L28 0"/><path d="M0 0L0 -26"/>
+    </g>
+    <circle cx="0" cy="0" r="6" fill="#3a2018"/>
+    <path d="M-34 52v16M34 52v16" stroke="#0a0706" stroke-width="7" stroke-linecap="round"/>
+    <g fill="none" stroke="#ffd15c" stroke-width="4" stroke-linecap="round" opacity="0.85">
+      <path d="M-66 -70c-10-8-18-8-26-4M66 -70c10-8 18-8 26-4"/>
+      <path d="M-80 0h-18M80 0h18"/>
+    </g>
+  </g>
+  <g transform="rotate(-4 880 700)">
+    <rect x="818" y="670" width="124" height="52" rx="26" fill="#7a281f" stroke="#0a0706" stroke-width="4"/>
+    <text x="880" y="705" text-anchor="middle" class="lab" font-size="26" fill="#fff8ea">3 HRS</text>
+  </g>
+
+  <g>
+    <path d="M132 842h82v84c0 20-14 32-36 32h-10c-22 0-36-12-36-32z" fill="#7a281f" stroke="#0a0706" stroke-width="7"/>
+    <path d="M214 862c34-4 36 46 2 44" fill="none" stroke="#0a0706" stroke-width="13"/>
+    <path d="M214 862c34-4 36 46 2 44" fill="none" stroke="#7a281f" stroke-width="6"/>
+    <text x="173" y="892" text-anchor="middle" class="lab" font-size="15" fill="#f6e7c9">STUDY</text>
+    <g fill="none" stroke="#fff8ea" stroke-width="5" stroke-linecap="round" opacity="0.4">
+      <path d="M150 826c-10-16 10-26 0-44"/><path d="M184 828c-10-16 10-26 0-44"/>
+    </g>
+  </g>
+
+  <g>
+    <rect x="34" y="986" width="196" height="34" rx="5" fill="#2c5f5a" stroke="#0a0706" stroke-width="5"/>
+    <rect x="46" y="954" width="172" height="34" rx="5" fill="#7a281f" stroke="#0a0706" stroke-width="5"/>
+    <rect x="62" y="922" width="146" height="34" rx="5" fill="#e3ad4d" stroke="#0a0706" stroke-width="5"/>
+    <path d="M80 940h110M70 972h96M58 1004h122" stroke="#f6e7c9" stroke-width="4" opacity="0.5"/>
+  </g>
+
+  <g>
+    <path d="M316 664c-8-18 6-34 28-34 6-20 30-28 48-16 12-18 40-18 52 0 22-8 44 4 46 24 20 2 30 20 20 36 6 18-10 32-30 30-8 18-32 22-48 10-14 16-40 14-50-4-22 6-40-6-40-24-14-6-18-16-14-26z" fill="#f6e7c9" stroke="#0a0706" stroke-width="6" stroke-linejoin="round"/>
+    <text x="398" y="698" text-anchor="middle" class="hand" font-size="22" fill="#3a2018">future me</text>
+    <circle cx="446" cy="736" r="10" fill="#f6e7c9" stroke="#0a0706" stroke-width="5"/>
+    <circle cx="458" cy="750" r="7" fill="#f6e7c9" stroke="#0a0706" stroke-width="4"/>
+    <circle cx="468" cy="762" r="4.5" fill="#f6e7c9" stroke="#0a0706" stroke-width="3"/>
+  </g>
+
+  <g fill="none" stroke="#f6e7c9" stroke-width="5" stroke-linecap="round" opacity="0.7">
+    <path d="M672 646c16-10 24-28 20-46"/>
+    <path d="M710 606c16-10 24-28 20-46"/>
+    <path d="M748 566c16-10 24-28 20-46"/>
+  </g>
+  <g class="lab" fill="#f6e7c9" opacity="0.75">
+    <text x="664" y="650" font-size="22">z</text><text x="702" y="610" font-size="30">z</text><text x="740" y="570" font-size="40">Z</text>
+  </g>
+
+  <g transform="rotate(-10 880 520)">
+    <rect x="850" y="490" width="72" height="62" rx="4" fill="#fff8ea" stroke="#0a0706" stroke-width="4"/>
+    <text x="886" y="518" text-anchor="middle" class="lab" font-size="15" fill="#7a281f">TUE</text>
+    <path d="M864 528h44M864 540h30" stroke="#b8a894" stroke-width="3"/>
+  </g>
+  <g transform="rotate(12 930 590)">
+    <rect x="900" y="560" width="72" height="62" rx="4" fill="#fff8ea" stroke="#0a0706" stroke-width="4"/>
+    <text x="936" y="588" text-anchor="middle" class="lab" font-size="15" fill="#7a281f">WED</text>
+    <path d="M914 598h44M914 610h30" stroke="#b8a894" stroke-width="3"/>
+  </g>
+
+  <rect width="1200" height="1200" filter="url(#grain)" opacity="0.085" style="mix-blend-mode:overlay"/>
+  <rect width="1200" height="1200" fill="url(#vig)"/>
+  <rect x="0" y="0" width="1200" height="338" fill="url(#topScrim)"/>
+  <rect x="0" y="900" width="1200" height="300" fill="url(#botScrim)"/>
+
+  <g class="mt">
+    <text x="600" y="150" font-size="96">I'LL STUDY</text>
+    <text x="600" y="248" font-size="96">CONSISTENTLY</text>
+    <text x="600" y="1074" font-size="80">SLEEP IS FOR THE WEAK…</text>
+    <text x="600" y="1154" font-size="80">AND ALSO ME.</text>
+  </g>
+
+  <g transform="translate(32,28)">
+    <rect width="230" height="46" rx="23" fill="#0b0706" fill-opacity="0.74" stroke="#f6e7c9" stroke-opacity="0.34" stroke-width="2"/>
+    <text x="115" y="30" text-anchor="middle" class="lab" font-size="17" fill="#f6e7c9" fill-opacity="0.9" letter-spacing="2">DEMO 02 · MEDIUM</text>
+  </g>
+</svg>

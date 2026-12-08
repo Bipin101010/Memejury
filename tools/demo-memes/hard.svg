@@ -1,0 +1,249 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+  <defs>
+    <linearGradient id="bgL" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#0a2244"/>
+      <stop offset="0.6" stop-color="#0a1830"/>
+      <stop offset="1" stop-color="#070d1b"/>
+    </linearGradient>
+    <linearGradient id="bgR" x1="0.4" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4a0f33"/>
+      <stop offset="0.55" stop-color="#320a24"/>
+      <stop offset="1" stop-color="#180612"/>
+    </linearGradient>
+    <linearGradient id="screenL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#102c4e"/>
+      <stop offset="1" stop-color="#081524"/>
+    </linearGradient>
+    <linearGradient id="phoneScreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c0d20"/>
+      <stop offset="1" stop-color="#16060f"/>
+    </linearGradient>
+    <linearGradient id="topScrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#05040a" stop-opacity="0.84"/>
+      <stop offset="0.62" stop-color="#05040a" stop-opacity="0.44"/>
+      <stop offset="1" stop-color="#05040a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="botScrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#05040a" stop-opacity="0"/>
+      <stop offset="0.34" stop-color="#05040a" stop-opacity="0.54"/>
+      <stop offset="1" stop-color="#05040a" stop-opacity="0.9"/>
+    </linearGradient>
+    <radialGradient id="glowL" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#4aa8ff" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#4aa8ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff5fb0" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#ff5fb0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.46" r="0.72">
+      <stop offset="0.5" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.66"/>
+    </radialGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#6ab6ff" stroke-width="1" opacity="0.09"/>
+    </pattern>
+    <pattern id="hearts" width="74" height="74" patternUnits="userSpaceOnUse">
+      <path d="M20 28c-6-8-16-4-16 5 0 9 11 14 16 20 5-6 16-11 16-20 0-9-10-13-16-5z" fill="#ff5fb0" opacity="0.08"/>
+    </pattern>
+    <clipPath id="headClip"><circle cx="600" cy="690" r="92"/></clipPath>
+    <clipPath id="bodyClip"><path d="M470 820 C455 880 450 980 460 1120 L740 1120 C750 980 745 880 730 820 C710 780 675 762 600 762 C525 762 490 780 470 820 Z"/></clipPath>
+    <filter id="textShadow"><feDropShadow dx="0" dy="8" stdDeviation="3" flood-color="#000" flood-opacity="0.72"/></filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.83" numOctaves="2" seed="37" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+    <style>
+      .mt{font-family:Impact,'Arial Black',sans-serif;font-weight:900;fill:#ffffff;stroke:#0a0706;stroke-width:12;paint-order:stroke fill;stroke-linejoin:round;text-anchor:middle;letter-spacing:1.5px;filter:url(#textShadow)}
+      .lab{font-family:'Arial Black',Arial,sans-serif;font-weight:900;fill:#fff8ea}
+      .hand{font-family:'Segoe Print','Comic Sans MS',cursive;font-weight:700}
+      .mono{font-family:Consolas,'Courier New',monospace;font-weight:700}
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="600" height="1200" fill="url(#bgL)"/>
+  <rect x="600" y="0" width="600" height="1200" fill="url(#bgR)"/>
+  <rect x="0" y="0" width="600" height="1200" fill="url(#grid)"/>
+  <rect x="600" y="0" width="600" height="1200" fill="url(#hearts)"/>
+  <rect x="588" y="0" width="24" height="1200" fill="#9fe3ff" opacity="0.12"/>
+  <path d="M600 0v1200" stroke="#ffd1ec" stroke-width="3" opacity="0.45"/>
+
+  <circle cx="300" cy="520" r="330" fill="url(#glowL)"/>
+  <circle cx="910" cy="600" r="360" fill="url(#glowR)"/>
+
+  <g>
+    <rect x="50" y="330" width="510" height="380" rx="24" fill="#080b13" stroke="#020306" stroke-width="10"/>
+    <rect x="74" y="354" width="462" height="332" rx="12" fill="url(#screenL)" stroke="#1f3a58" stroke-width="3"/>
+    <g opacity="0.55" stroke="#6ab6ff" stroke-width="2">
+      <path d="M92 620h130M92 646h92M92 438h70"/>
+      <path d="M92 600l40-18 32 10 44-40 40 8 48-52 42 14 58-44" fill="none" stroke="#4aa8ff" stroke-width="4"/>
+    </g>
+    <g fill="#163a5e" stroke="#4aa8ff" stroke-width="2" opacity="0.65">
+      <rect x="392" y="556" width="18" height="62"/><rect x="418" y="536" width="18" height="82"/><rect x="444" y="512" width="18" height="106"/><rect x="470" y="486" width="18" height="132"/>
+    </g>
+    <text x="303" y="392" text-anchor="middle" class="lab" font-size="24" fill="#cbe8ff" letter-spacing="1">UNLOCK YOUR POTENTIAL</text>
+    <text x="303" y="418" text-anchor="middle" class="mono" font-size="14" fill="#7fb8e8" letter-spacing="2">A 47-MINUTE MASTERCLASS</text>
+    <circle cx="300" cy="520" r="58" fill="#ffb066" opacity="0.18"/>
+    <g>
+      <path d="M246 604c8-40 30-60 54-60s46 20 54 60z" fill="#e3ad4d" stroke="#0a0706" stroke-width="6"/>
+      <circle cx="300" cy="500" r="42" fill="#ffcf9c" stroke="#0a0706" stroke-width="6"/>
+      <path d="M266 494c4-30 24-46 48-42 18 4 28 20 26 42-8-10-22-14-36-12-16 2-28 6-38 12z" fill="#3a2018" stroke="#0a0706" stroke-width="5"/>
+      <path d="M262 488c-8 18-8 36 2 48M338 488c8 18 8 36-2 48" fill="none" stroke="#0a0706" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="286" cy="504" r="5" fill="#20120c"/><circle cx="316" cy="504" r="5" fill="#20120c"/>
+      <path d="M286 524c10 8 22 8 32 0" fill="none" stroke="#20120c" stroke-width="4" stroke-linecap="round"/>
+      <path d="M348 570l34-22" stroke="#0a0706" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="386" cy="544" r="10" fill="#ffcf9c" stroke="#0a0706" stroke-width="5"/>
+    </g>
+    <g class="mono" font-size="15" fill="#9fe3ff">
+      <text x="410" y="438">✓ systems</text>
+      <text x="410" y="462">✓ discipline</text>
+      <text x="410" y="486">✓ 5am</text>
+    </g>
+    <g>
+      <rect x="96" y="642" width="418" height="14" rx="7" fill="#173252" stroke="#0a0706" stroke-width="3"/>
+      <rect x="98" y="644" width="14" height="10" rx="5" fill="#4aa8ff"/>
+      <text x="502" y="630" text-anchor="end" class="mono" font-size="13" fill="#9fe3ff">01:24 / 47:00</text>
+    </g>
+
+  </g>
+
+  <g>
+    <rect x="716" y="296" width="438" height="648" rx="54" fill="#0b060b" stroke="#020306" stroke-width="11"/>
+    <rect x="740" y="320" width="390" height="600" rx="38" fill="url(#phoneScreen)" stroke="#3a1d32" stroke-width="4"/>
+    <rect x="878" y="334" width="114" height="18" rx="9" fill="#070409"/>
+    <text x="760" y="380" class="lab" font-size="18" fill="#ffd1ec">memes · for you</text>
+    <text x="1108" y="380" text-anchor="end" class="hand" font-size="16" fill="#ff9fd0">∞</text>
+    <g>
+      <rect x="760" y="396" width="350" height="166" rx="18" fill="#42152c" stroke="#7a2a4d" stroke-width="3"/>
+      <circle cx="832" cy="476" r="42" fill="#ffb066" stroke="#0a0706" stroke-width="5"/>
+      <ellipse cx="820" cy="468" rx="10" ry="13" fill="#fff8ea"/><ellipse cx="850" cy="468" rx="10" ry="13" fill="#fff8ea"/>
+      <circle cx="822" cy="470" r="4" fill="#1b1210"/><circle cx="848" cy="470" r="4" fill="#1b1210"/>
+      <path d="M816 494c10 10 24 10 34 0" fill="none" stroke="#1b1210" stroke-width="4" stroke-linecap="round"/>
+      <text x="890" y="452" class="lab" font-size="20" fill="#fff8ea">me at 3am</text>
+      <text x="890" y="480" class="hand" font-size="17" fill="#ffb7d8">still scrolling</text>
+      <text x="1080" y="540" text-anchor="end" class="lab" font-size="15" fill="#ff9fd0">12.4k likes</text>
+    </g>
+    <g>
+      <rect x="760" y="574" width="350" height="166" rx="18" fill="#4a1a2a" stroke="#7a2a4d" stroke-width="3"/>
+      <circle cx="832" cy="654" r="42" fill="#7ad7ff" stroke="#0a0706" stroke-width="5"/>
+      <circle cx="820" cy="646" r="12" fill="#fff8ea"/><circle cx="850" cy="646" r="12" fill="#fff8ea"/>
+      <circle cx="820" cy="648" r="5" fill="#1b1210"/><circle cx="850" cy="648" r="5" fill="#1b1210"/>
+      <path d="M816 678q6-10 16-4 10-6 16 4" fill="none" stroke="#1b1210" stroke-width="4" stroke-linecap="round"/>
+      <path d="M808 660c-4 10-2 18 4 24M852 660c4 10 2 18-4 24" fill="none" stroke="#3aa8e0" stroke-width="4" stroke-linecap="round"/>
+      <text x="890" y="630" class="lab" font-size="20" fill="#fff8ea">LOL</text>
+      <text x="890" y="658" class="hand" font-size="17" fill="#ffb7d8">why is this me</text>
+      <text x="1080" y="718" text-anchor="end" class="lab" font-size="15" fill="#ff9fd0">8.1k likes</text>
+    </g>
+    <g>
+      <rect x="760" y="752" width="350" height="148" rx="18" fill="#3a2030" stroke="#7a2a4d" stroke-width="3"/>
+      <g transform="translate(832 826)">
+        <path d="M-36-26l-8-26 26 14zM36-26l8-26-26 14z" fill="#8ee6a0" stroke="#0a0706" stroke-width="4"/>
+        <circle r="40" fill="#8ee6a0" stroke="#0a0706" stroke-width="5"/>
+        <circle cx="-14" cy="-6" r="10" fill="#fff8ea"/><circle cx="14" cy="-6" r="10" fill="#fff8ea"/>
+        <circle cx="-14" cy="-4" r="4" fill="#1b1210"/><circle cx="14" cy="-4" r="4" fill="#1b1210"/>
+        <path d="M-12 14q12 10 24 0" fill="none" stroke="#1b1210" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <text x="890" y="800" class="lab" font-size="20" fill="#fff8ea">same</text>
+      <text x="890" y="828" class="hand" font-size="17" fill="#ffb7d8">no thoughts</text>
+      <text x="1080" y="882" text-anchor="end" class="lab" font-size="15" fill="#ff9fd0">41k likes</text>
+    </g>
+    <g fill="#ff9fd0" opacity="0.85">
+      <path d="M704 470c-10-14-28-8-28 8 0 14 18 22 28 32 10-10 28-18 28-32 0-16-18-22-28-8z"/>
+      <path d="M708 736c-7-10-20-6-20 6 0 10 13 16 20 23 7-7 20-13 20-23 0-12-13-16-20-6z" opacity="0.7"/>
+    </g>
+  </g>
+
+  <g>
+    <path d="M470 820 C455 880 450 980 460 1120 L740 1120 C750 980 745 880 730 820 C710 780 675 762 600 762 C525 762 490 780 470 820 Z" fill="#242b3d" stroke="#0a0706" stroke-width="8" stroke-linejoin="round"/>
+    <g clip-path="url(#bodyClip)">
+      <rect x="440" y="740" width="160" height="400" fill="#4aa8ff" opacity="0.22"/>
+      <rect x="600" y="740" width="160" height="400" fill="#ff5fb0" opacity="0.24"/>
+    </g>
+    <path d="M470 820 C455 880 450 980 460 1120" fill="none" stroke="#76c6ff" stroke-width="6" opacity="0.6"/>
+    <path d="M730 820 C745 880 750 980 740 1120" fill="none" stroke="#ff8fc8" stroke-width="6" opacity="0.6"/>
+    <rect x="566" y="726" width="68" height="48" rx="16" fill="#b9825b" stroke="#0a0706" stroke-width="7"/>
+    <path d="M512 668 C500 606 532 560 570 570 C582 532 626 528 644 562 C678 540 712 566 706 606 C722 628 712 658 698 672 C692 628 678 604 648 598 C636 578 608 576 590 594 C564 586 538 604 530 638 C524 654 520 664 512 668 Z" fill="#241512" stroke="#0a0706" stroke-width="7" stroke-linejoin="round"/>
+    <circle cx="600" cy="690" r="92" fill="#b9825b" stroke="#0a0706" stroke-width="8"/>
+    <g clip-path="url(#headClip)">
+      <rect x="500" y="590" width="100" height="210" fill="#4aa8ff" opacity="0.18"/>
+      <rect x="600" y="590" width="100" height="210" fill="#ff5fb0" opacity="0.2"/>
+    </g>
+    <path d="M510 690c-18-2-28 12-24 28 4 14 20 18 32 8M690 690c18-2 28 12 24 28-4 14-20 18-32 8" fill="#b9825b" stroke="#0a0706" stroke-width="7"/>
+    <path d="M542 660c12-10 32-10 44-2M614 658c12-8 32-8 44 2" fill="none" stroke="#3a2018" stroke-width="6" stroke-linecap="round"/>
+    <g>
+      <ellipse cx="566" cy="694" rx="24" ry="27" fill="#fff8ea" stroke="#0a0706" stroke-width="5"/>
+      <ellipse cx="634" cy="694" rx="24" ry="27" fill="#fff8ea" stroke="#0a0706" stroke-width="5"/>
+      <rect x="560" y="686" width="12" height="18" rx="5" fill="#4aa8ff" stroke="#0a0706" stroke-width="3"/>
+      <rect x="628" y="686" width="12" height="18" rx="5" fill="#ff5fb0" stroke="#0a0706" stroke-width="3"/>
+      <path d="M540 676c10-8 24-8 34-2M626 674c12-8 26-8 36 2" fill="none" stroke="#0a0706" stroke-width="5" stroke-linecap="round"/>
+      <path d="M544 722c10 8 24 8 34 0M622 722c10 8 24 8 34 0" fill="none" stroke="#6b4630" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+    </g>
+    <path d="M584 706c4 6 4 12 0 18" fill="none" stroke="#8a5536" stroke-width="4" stroke-linecap="round"/>
+    <path d="M572 744c10-6 22-6 32 0 8 4 8 12 0 14-12 4-24 2-32-2-6-4-6-8 0-12z" fill="#5a1a16" stroke="#0a0706" stroke-width="4"/>
+    <path d="M548 782c16 14 36 20 56 20" fill="none" stroke="#0a0706" stroke-width="9" stroke-linecap="round"/>
+    <path d="M548 782c16 14 36 20 56 20" fill="none" stroke="#2c7d74" stroke-width="4" stroke-linecap="round"/>
+    <rect x="656" y="796" width="44" height="58" rx="16" fill="#241512" stroke="#0a0706" stroke-width="5" transform="rotate(8 678 825)"/>
+    <rect x="500" y="796" width="44" height="58" rx="16" fill="#241512" stroke="#0a0706" stroke-width="5" transform="rotate(-8 522 825)"/>
+    <path d="M586 820v54M614 820v54" stroke="#f6e7c9" stroke-width="6" stroke-linecap="round"/>
+    <path d="M688 856 C724 866 754 894 774 930 L740 962 C720 930 692 910 660 900 Z" fill="#242b3d" stroke="#0a0706" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M688 856 C724 866 754 894 774 930" fill="none" stroke="#ff8fc8" stroke-width="5" opacity="0.5"/>
+    <g transform="rotate(-12 786 944)">
+      <ellipse cx="786" cy="944" rx="27" ry="31" fill="#b9825b" stroke="#0a0706" stroke-width="6"/>
+      <rect x="768" y="916" width="14" height="32" rx="7" fill="#b9825b" stroke="#0a0706" stroke-width="5"/>
+      <rect x="784" y="910" width="14" height="38" rx="7" fill="#b9825b" stroke="#0a0706" stroke-width="5"/>
+      <rect x="800" y="918" width="13" height="30" rx="6.5" fill="#b9825b" stroke="#0a0706" stroke-width="5"/>
+    </g>
+  </g>
+
+  <g transform="rotate(-5 415 928)">
+    <rect x="300" y="842" width="224" height="126" rx="8" fill="#0c1d33" stroke="#0a0706" stroke-width="7"/>
+    <rect x="312" y="854" width="200" height="102" rx="4" fill="#123a63" stroke="#2a6ca8" stroke-width="3"/>
+    <text x="412" y="900" text-anchor="middle" class="lab" font-size="38" fill="#9fe3ff">03%</text>
+    <rect x="326" y="918" width="172" height="10" rx="5" fill="#0a1c30"/>
+    <rect x="328" y="920" width="18" height="6" rx="3" fill="#4aa8ff"/>
+    <rect x="292" y="968" width="240" height="18" rx="6" fill="#1a2436" stroke="#0a0706" stroke-width="5"/>
+    <path d="M700 902l-62-20" stroke="#0a0706" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <g>
+    <g transform="translate(96 716)">
+      <rect width="166" height="44" rx="22" fill="#091a2e" stroke="#4aa8ff" stroke-width="3"/>
+      <text x="83" y="29" text-anchor="middle" class="lab" font-size="18" fill="#9fe3ff">STREAK: 0</text>
+    </g>
+    <g stroke="#6ab6ff" stroke-width="4" fill="#081524">
+      <rect x="100" y="784" width="44" height="44" rx="9"/>
+      <rect x="172" y="842" width="44" height="44" rx="9"/>
+      <rect x="244" y="784" width="44" height="44" rx="9"/>
+    </g>
+
+    <g transform="translate(96 980)" opacity="0">
+      <path d="M0 14h20v28H0zM8 14V4h12v10" fill="none" stroke="#9fe3ff" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M2 6h8V0H2z" fill="none" stroke="#9fe3ff" stroke-width="4"/>
+      <text x="34" y="38" class="lab" font-size="18" fill="#9fe3ff" opacity="0.8">productivity</text>
+    </g>
+    <g fill="none" stroke="#ff8fc8" stroke-width="5" stroke-linecap="round" opacity="0.7">
+      <path d="M690 548c-10-12-26-6-26 8 0 12 16 20 26 28 10-8 26-16 26-28 0-14-16-20-26-8z"/>
+      <path d="M706 640c-8-10-20-5-20 6 0 9 12 15 20 21 8-6 20-12 20-21 0-11-12-16-20-6z"/>
+      <path d="M682 760c-7-8-18-4-18 5 0 8 11 14 18 19 7-5 18-11 18-19 0-9-11-13-18-5z"/>
+    </g>
+
+  </g>
+
+  <rect width="1200" height="1200" filter="url(#grain)" opacity="0.085" style="mix-blend-mode:overlay"/>
+  <rect width="1200" height="1200" fill="url(#vig)"/>
+  <rect x="0" y="0" width="1200" height="338" fill="url(#topScrim)"/>
+  <rect x="0" y="890" width="1200" height="310" fill="url(#botScrim)"/>
+
+  <g class="mt">
+    <text x="600" y="146" font-size="84">WATCHING A 47-MINUTE</text>
+    <text x="600" y="236" font-size="84">TUTORIAL…</text>
+    <text x="600" y="1070" font-size="78">…SO I CAN FEEL PRODUCTIVE</text>
+    <text x="600" y="1152" font-size="78">WITHOUT DOING THE WORK.</text>
+  </g>
+
+  <g transform="translate(32,28)">
+    <rect width="196" height="46" rx="23" fill="#0b0706" fill-opacity="0.74" stroke="#f6e7c9" stroke-opacity="0.34" stroke-width="2"/>
+    <text x="98" y="30" text-anchor="middle" class="lab" font-size="17" fill="#f6e7c9" fill-opacity="0.9" letter-spacing="2">DEMO 03 · HARD</text>
+  </g>
+</svg>

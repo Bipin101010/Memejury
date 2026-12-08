@@ -1,0 +1,24 @@
+.mc-title-badge {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  aspect-ratio: 1;
+  line-height: 0;
+  filter: drop-shadow(0 4px 6px rgba(36, 23, 17, 0.24));
+  vertical-align: middle;
+}
+
+.mc-title-badge__svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mc-title-badge {
+    filter: none;
+  }
+}

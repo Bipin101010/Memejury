@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img">
+  <title>Wi-Fi Ghost</title>
+  <desc>A pale ghost with a teal Wi-Fi symbol on its chest.</desc>
+  <circle cx="128" cy="128" r="116" fill="#f4e7cf" stroke="#2a1512" stroke-width="10"/>
+  <g stroke="#2a1512" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M82 206V132C82 102 102 78 128 78C154 78 174 102 174 132V206L159 194L144 206L128 194L113 206L98 194L82 206Z" fill="#f4e7cf"/>
+    <path d="M106 150c12-12 32-12 44 0" fill="none" stroke="#2f6f6a" stroke-width="10"/>
+    <path d="M118 164c6-5 14-5 20 0" fill="none" stroke="#2f6f6a" stroke-width="10"/>
+    <circle cx="128" cy="176" r="6" fill="#2f6f6a" stroke="none"/>
+    <circle cx="112" cy="110" r="7" fill="#2a1512" stroke="none"/>
+    <circle cx="144" cy="110" r="7" fill="#2a1512" stroke="none"/>
+  </g>
+</svg>

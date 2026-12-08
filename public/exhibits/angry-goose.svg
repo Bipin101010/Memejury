@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img">
+  <title>Angry Goose</title>
+  <desc>An angry white goose head with an orange beak and a furrowed brow.</desc>
+  <circle cx="128" cy="128" r="116" fill="#f4e7cf" stroke="#2a1512" stroke-width="10"/>
+  <g stroke="#2a1512" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 210c-8-30 4-52 24-68 12-10 16-20 10-32-8-16 0-34 20-38 22-4 40 12 40 34 0 14-8 24-18 30l-6 4v70z" fill="#f4e7cf"/>
+    <path d="M168 92l36 12-36 14z" fill="#d4a64a"/>
+    <circle cx="152" cy="80" r="6" fill="#2a1512" stroke="none"/>
+    <path d="M134 66l22 8" stroke-width="7"/>
+    <path d="M116 150c18 10 34 8 46-4" fill="none" stroke-width="6"/>
+  </g>
+</svg>

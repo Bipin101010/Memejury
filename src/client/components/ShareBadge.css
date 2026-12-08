@@ -1,0 +1,161 @@
+.mc-share-badge {
+  --mc-share-paper: var(--mc-paper, #f6ecd8);
+  --mc-share-paper-2: var(--mc-paper-2, #efe0c4);
+  --mc-share-ink: var(--mc-ink, #241711);
+  --mc-share-soft: var(--mc-ink-soft, #4a3428);
+  --mc-share-faint: var(--mc-ink-faint, #7a6252);
+  --mc-share-line: var(--mc-line, rgba(36, 23, 17, 0.16));
+  --mc-share-gold: var(--mc-gold, #c08a2e);
+  --mc-share-gold-bright: var(--mc-gold-bright, #e8b64c);
+  --mc-share-gold-dim: var(--mc-gold-dim, #8a6520);
+
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  width: 100%;
+  min-width: 0;
+  padding: clamp(0.8rem, 2.4vw, 1.1rem);
+  color: var(--mc-share-ink);
+  background-color: var(--mc-share-paper);
+  background-image:
+    radial-gradient(
+      ellipse at 16% 0%,
+      color-mix(in srgb, var(--mc-share-gold-bright) 12%, transparent),
+      transparent 58%
+    ),
+    repeating-linear-gradient(
+      0deg,
+      color-mix(in srgb, var(--mc-share-ink) 2%, transparent) 0 1px,
+      transparent 1px 4px
+    ),
+    linear-gradient(155deg, var(--mc-share-paper), var(--mc-share-paper-2));
+  border: 1px solid var(--mc-share-line);
+  border-radius: var(--mc-radius, 14px);
+  box-shadow:
+    0 16px 32px -28px var(--mc-shadow, rgba(36, 23, 17, 0.28)),
+    inset 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+
+.mc-share-badge__head {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  min-width: 0;
+}
+
+.mc-share-badge__mark {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 2.1rem;
+  height: 2.1rem;
+  border: 1px solid var(--mc-share-gold-dim);
+  border-radius: 50%;
+  color: #2b1a0b;
+  background-color: var(--mc-share-gold);
+  background-image: radial-gradient(
+    circle at 34% 26%,
+    var(--mc-share-gold-bright),
+    var(--mc-share-gold) 52%,
+    var(--mc-share-gold-dim) 100%
+  );
+  box-shadow:
+    0 2px 0 rgba(36, 23, 17, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.42);
+}
+
+.mc-share-badge__head-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.12rem;
+  min-width: 0;
+}
+
+.mc-share-badge__kicker {
+  margin: 0;
+  color: var(--mc-share-gold-dim);
+  font-size: 0.58rem;
+  letter-spacing: 0.15em;
+}
+
+.mc-share-badge__title {
+  margin: 0;
+  color: var(--mc-share-ink);
+  font-family: var(--mc-font-display, Georgia, 'Times New Roman', serif);
+  font-size: clamp(1.02rem, 2.8vw, 1.2rem);
+  font-weight: 700;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+.mc-share-badge__hint {
+  margin: 0;
+  color: var(--mc-share-faint);
+  font-size: 0.74rem;
+  line-height: 1.45;
+}
+
+.mc-share-badge .mc-btn {
+  min-height: 44px;
+}
+
+.mc-share-badge__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  width: 100%;
+  min-width: 0;
+}
+
+.mc-share-badge__actions .mc-btn {
+  flex: 1 1 9rem;
+  min-height: 44px;
+}
+
+.mc-share-badge__icon {
+  flex: 0 0 auto;
+}
+
+.mc-share-badge__signin {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  padding-top: 0.45rem;
+  border-top: 1px dashed var(--mc-share-line);
+}
+
+.mc-share-badge__signin-text {
+  margin: 0;
+  color: var(--mc-share-soft);
+  font-size: 0.76rem;
+  line-height: 1.4;
+}
+
+.mc-share-badge__note {
+  margin: 0;
+  padding-top: 0.42rem;
+  border-top: 1px dashed var(--mc-share-line);
+  color: var(--mc-share-faint);
+  font-size: 0.68rem;
+  line-height: 1.4;
+}
+
+@media (min-width: 640px) {
+  .mc-share-badge {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .mc-share-badge__actions .mc-btn {
+    flex-basis: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mc-share-badge__mark {
+    transition: none;
+  }
+}

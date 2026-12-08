@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img">
+  <title>Rubber Duck</title>
+  <desc>A yellow rubber duck with an orange beak.</desc>
+  <circle cx="128" cy="128" r="116" fill="#f4e7cf" stroke="#2a1512" stroke-width="10"/>
+  <g stroke="#2a1512" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M66 172c-14-22-4-48 20-56 6-24 28-40 52-36 20 3 34 19 34 39 0 12-6 22-15 29 22 4 37 18 37 36 0 16-15 28-35 28H98c-18 0-30-16-32-40z" fill="#d4a64a"/>
+    <path d="M172 112l32 9-32 12z" fill="#7a241d"/>
+    <circle cx="158" cy="98" r="6" fill="#2a1512" stroke="none"/>
+    <path d="M100 148c18 12 38 10 52-2" fill="none" stroke-width="6"/>
+  </g>
+</svg>

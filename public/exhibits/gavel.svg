@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img">
+  <title>Gavel</title>
+  <desc>A wooden judge gavel with a brass mallet head and a sound block.</desc>
+  <circle cx="128" cy="128" r="116" fill="#f4e7cf" stroke="#2a1512" stroke-width="10"/>
+  <g stroke="#2a1512" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="82" y="222" width="92" height="16" rx="8" fill="#2f6f6a"/>
+    <g transform="rotate(-35 128 128)">
+      <rect x="64" y="86" width="128" height="46" rx="16" fill="#d4a64a"/>
+      <rect x="118" y="120" width="20" height="108" rx="9" fill="#7a241d"/>
+      <rect x="88" y="86" width="10" height="46" rx="5" fill="#7a241d" stroke="none"/>
+      <rect x="158" y="86" width="10" height="46" rx="5" fill="#7a241d" stroke="none"/>
+    </g>
+  </g>
+</svg>

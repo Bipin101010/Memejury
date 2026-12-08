@@ -1,0 +1,23 @@
+#root {
+  min-height: 100%;
+  min-height: 100dvh;
+}
+
+.mc-app {
+  isolation: isolate;
+}
+
+.mc-app * {
+  box-sizing: border-box;
+}
+
+.mc-app button,
+.mc-app input,
+.mc-app textarea {
+  font: inherit;
+}
+
+.mc-app img {
+  max-width: 100%;
+  display: block;
+}

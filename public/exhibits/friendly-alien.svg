@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img">
+  <title>Friendly Alien</title>
+  <desc>A smiling green alien head with antennae and big eyes.</desc>
+  <circle cx="128" cy="128" r="116" fill="#f4e7cf" stroke="#2a1512" stroke-width="10"/>
+  <g stroke="#2a1512" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M94 62L82 34M162 62l14-28" fill="none" stroke-width="7"/>
+    <circle cx="80" cy="28" r="9" fill="#d4a64a"/>
+    <circle cx="178" cy="28" r="9" fill="#d4a64a"/>
+    <path d="M128 54c38 0 68 28 68 66 0 38-30 64-68 64s-68-26-68-64c0-38 30-66 68-66z" fill="#6f9a52"/>
+    <ellipse cx="104" cy="116" rx="16" ry="21" fill="#2a1512" stroke="none"/>
+    <ellipse cx="152" cy="116" rx="16" ry="21" fill="#2a1512" stroke="none"/>
+    <circle cx="109" cy="109" r="5" fill="#fff8ea" stroke="none"/>
+    <circle cx="157" cy="109" r="5" fill="#fff8ea" stroke="none"/>
+    <path d="M104 148c14 16 34 16 48 0" fill="none" stroke-width="6"/>
+  </g>
+</svg>

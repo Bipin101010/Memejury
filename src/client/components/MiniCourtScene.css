@@ -1,0 +1,217 @@
+.mc-mini-court {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-width: 0;
+}
+
+.mc-mini-court__svg {
+  display: block;
+  width: min(180px, 100%);
+  height: auto;
+  aspect-ratio: 220 / 120;
+  overflow: visible;
+  filter: drop-shadow(0 6px 10px rgba(36, 23, 17, 0.22));
+}
+
+.mc-mini__judge-torso {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  animation: mc-mini-breathe 5.2s ease-in-out infinite;
+}
+
+.mc-mini__judge-eyes {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: mc-mini-blink 6.4s ease-in-out infinite;
+}
+
+.mc-mini__judge-brows {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: mc-mini-brow 7.6s ease-in-out infinite;
+}
+
+.mc-mini__gavel {
+  transform-box: view-box;
+  transform-origin: 143px 42px;
+  animation: mc-mini-gavel 7.2s ease-in-out infinite;
+}
+
+.mc-mini__juror {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  animation: mc-mini-sway 5.6s ease-in-out infinite alternate;
+}
+
+.mc-mini__juror--1 {
+  animation-duration: 5.1s;
+  animation-delay: -0.5s;
+}
+
+.mc-mini__juror--2 {
+  animation-duration: 6s;
+  animation-delay: -1.4s;
+}
+
+.mc-mini__juror--3 {
+  animation-duration: 5.4s;
+  animation-delay: -2.2s;
+}
+
+.mc-mini__juror--4 {
+  animation-duration: 6.3s;
+  animation-delay: -0.9s;
+}
+
+.mc-mini__juror--5 {
+  animation-duration: 5.8s;
+  animation-delay: -1.8s;
+}
+
+.mc-mini__juror-eyes {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: mc-mini-blink 6s ease-in-out infinite;
+}
+
+.mc-mini__juror--1 .mc-mini__juror-eyes {
+  animation-duration: 5.7s;
+  animation-delay: -1.1s;
+}
+
+.mc-mini__juror--2 .mc-mini__juror-eyes {
+  animation-duration: 6.6s;
+  animation-delay: -2.6s;
+}
+
+.mc-mini__juror--3 .mc-mini__juror-eyes {
+  animation-duration: 6.1s;
+  animation-delay: -0.8s;
+}
+
+.mc-mini__juror--4 .mc-mini__juror-eyes {
+  animation-duration: 5.4s;
+  animation-delay: -3.2s;
+}
+
+.mc-mini__juror--5 .mc-mini__juror-eyes {
+  animation-duration: 6.9s;
+  animation-delay: -2s;
+}
+
+.mc-mini__juror-body {
+  fill: #3b271a;
+}
+
+.mc-mini__juror-hair {
+  fill: #3f2717;
+}
+
+.mc-mini__juror-cap {
+  fill: #1f6b66;
+}
+
+.mc-mini__juror-beard {
+  fill: #4a3020;
+}
+
+.mc-mini__juror-skin--1 {
+  fill: #e8b98f;
+}
+
+.mc-mini__juror-skin--2 {
+  fill: #d9a273;
+}
+
+.mc-mini__juror-skin--3 {
+  fill: #c88d63;
+}
+
+.mc-mini__juror-skin--4 {
+  fill: #f0c8a3;
+}
+
+.mc-mini__juror-skin--5 {
+  fill: #a9714f;
+}
+
+@keyframes mc-mini-breathe {
+  0%,
+  100% {
+    transform: translateY(0) scaleY(1);
+  }
+  50% {
+    transform: translateY(-0.6px) scaleY(1.008);
+  }
+}
+
+@keyframes mc-mini-blink {
+  0%,
+  91%,
+  100% {
+    transform: scaleY(1);
+  }
+  94%,
+  96% {
+    transform: scaleY(0.08);
+  }
+}
+
+@keyframes mc-mini-brow {
+  0%,
+  82%,
+  100% {
+    transform: translateY(0);
+  }
+  86% {
+    transform: translateY(-1.4px);
+  }
+  92% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes mc-mini-sway {
+  from {
+    transform: rotate(-1.2deg);
+  }
+  to {
+    transform: rotate(1.2deg);
+  }
+}
+
+@keyframes mc-mini-gavel {
+  0%,
+  76%,
+  100% {
+    transform: rotate(0deg);
+  }
+  81% {
+    transform: rotate(-18deg);
+  }
+  87% {
+    transform: rotate(24deg);
+  }
+  91% {
+    transform: rotate(9deg);
+  }
+  95% {
+    transform: rotate(20deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mc-mini-court *,
+  .mc-mini-court *::before,
+  .mc-mini-court *::after {
+    animation: none !important;
+  }
+}
+
+.mc-app[data-motion='calm'] .mc-mini-court *,
+.mc-app[data-motion='calm'] .mc-mini-court *::before,
+.mc-app[data-motion='calm'] .mc-mini-court *::after {
+  animation: none !important;
+}
