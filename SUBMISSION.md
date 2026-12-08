@@ -3,7 +3,7 @@
 
 **Demo post URL:** https://www.reddit.com/r/shiva01/comments/1yg4ial/memejury_official_demo_the_coin_jar_verdict/
 
-**Repo URL:** `<!-- PASTE THE PUBLIC GITHUB REPO URL HERE -->`
+**Repo URL:** https://github.com/Bipin101010/Memejury
 
 **Demo video:** `<!-- PASTE THE PUBLIC DEMO VIDEO URL HERE (optional) -->`
 

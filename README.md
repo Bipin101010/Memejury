@@ -271,7 +271,6 @@ Do **not** run `npx devvit publish` or submit the app for public review. The app
 - **The old inline demo post cannot scroll correctly.** Use **Create fresh demo post**.
 - **Scope is Daily Court.** Quick Trial, Caption Battle, Random Word, Special Events, and the Community Case builder are not shipped. Two achievements (`First Duel`, `Duel Specialist`) remain dormant.
 - **The public "5 L cancels 1 W" claim was removed.** `weightedNetScore` still exists in `src/shared/scoring.ts` and feeds stored net/aura fields; do not advertise the old rule without a live playtest.
-- **License file mismatch.** `package.json` declares BSD-3-Clause, while the checked-in `LICENSE` text currently reads MIT. Reconcile before a public release.
 
 ## License
 
